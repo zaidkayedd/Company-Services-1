@@ -762,8 +762,8 @@ export default function CompanyWebsite() {
           <Separator className="mb-8 bg-white/20" />
 
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-white/70">
-            <p>© 2024 NexVista. All rights reserved.</p>
-            <p>Made with ❤️ for exceptional digital experiences</p>
+            <p>© 2026 . All rights reserved.</p>
+            <p>Developed by Artl Studio, LLC</p>
           </div>
         </div>
       </footer>
